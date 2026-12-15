@@ -21,7 +21,7 @@ Keep the Vercel WAF rule `Protect Kayleigh responses` enabled and published. It 
 
 ## Production verification
 
-Check the exact canonical alias, home page, JavaScript and CSS assets, `robots.txt`, `sitemap.xml`, favicon, and Open Graph image. Inspect 320, 375, 390, 430, 768, 1024, and 1440px layouts with no horizontal overflow. Test the game and all invitation visuals. Use a controlled production submission only when inbox access is available, then confirm exactly one provider event and one received email.
+Check the exact canonical alias, home page, JavaScript and CSS assets, `robots.txt`, the noindex meta tag and `X-Robots-Tag` header, favicon, and Open Graph image. Inspect 320, 375, 390, 430, 768, 1024, and 1440px layouts with no horizontal overflow. Test the game and all invitation visuals. Use a controlled production submission only when inbox access is available, then confirm exactly one provider event and one received email.
 
 ## Demo safety and what not to edit
 
