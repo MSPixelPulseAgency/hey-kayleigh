@@ -2,7 +2,7 @@
 
 ## Project identity
 
-- GitHub repository: `MSPixelPulseAgency/hey-kayleigh`
+- GitHub repository: `Tryout-Arena/hey-kayleigh` (transferred from `MSPixelPulseAgency` on 15 Dec 2026; same repository, history and Vercel project)
 - Branch: `main`
 - Vercel project: `hey-kayleigh`
 - Target URL: `https://hey-kayleigh.vercel.app`
@@ -10,6 +10,7 @@
 - Build command: `npm run build`
 - Output directory: `dist`
 - Contact details: none
+- Search visibility: personal microsite, kept `noindex` (meta tag + `X-Robots-Tag` in `vercel.json`). Not part of the MSPixelPulse agency portfolio.
 
 ## Pre-deployment checks
 
